@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [Quita las secciones que no dicen nada](reglas/17-quita-las-secciones-que-no-dicen-nada.md)
 - [Revisa los enlaces](reglas/18-revisa-los-enlaces.md)
 - [Cambia el título y la vista previa](reglas/19-cambia-el-titulo-y-la-vista-previa.md)
+- [Léela en voz alta](reglas/20-leela-en-voz-alta.md)
