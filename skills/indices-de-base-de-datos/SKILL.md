@@ -32,3 +32,4 @@ Abre solo las que apliquen al caso.
 - [Pide solo las columnas que ocupas](reglas/09-pide-solo-las-columnas-que-ocupas.md)
 - [Pocos valores distintos ayudan poco](reglas/10-pocos-valores-distintos-ayudan-poco.md)
 - [Evita saltarte miles de renglones](reglas/11-evita-saltarte-miles-de-renglones.md)
+- [Lo único se protege en la base](reglas/12-lo-unico-se-protege-en-la-base.md)
