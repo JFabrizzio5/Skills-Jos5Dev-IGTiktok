@@ -32,3 +32,4 @@ Abre solo las que apliquen al caso.
 - [Saca los secretos del código](reglas/09-saca-los-secretos-del-codigo.md)
 - [Revisa las tareas programadas](reglas/10-revisa-las-tareas-programadas.md)
 - [Cuida acentos y codificación](reglas/11-cuida-acentos-y-codificacion.md)
+- [Compara viejo contra nuevo](reglas/12-compara-viejo-contra-nuevo.md)
