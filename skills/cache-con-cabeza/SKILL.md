@@ -37,3 +37,4 @@ Abre solo las que apliquen al caso.
 - [Mide si de verdad acierta](reglas/14-mide-si-de-verdad-acierta.md)
 - [Guarda respuestas, no errores](reglas/15-guarda-respuestas-no-errores.md)
 - [Borra después de guardar en la base](reglas/16-borra-despues-de-guardar-en-la-base.md)
+- [Aprovecha la del navegador](reglas/17-aprovecha-la-del-navegador.md)
