@@ -31,3 +31,4 @@ Abre solo las que apliquen al caso.
 - [Compara monto y moneda](reglas/08-compara-monto-y-moneda.md)
 - [Guarda el aviso original](reglas/09-guarda-el-aviso-original.md)
 - [Ten forma de volver a procesar](reglas/10-ten-forma-de-volver-a-procesar.md)
+- [Reintenta con pausas crecientes](reglas/11-reintenta-con-pausas-crecientes.md)
