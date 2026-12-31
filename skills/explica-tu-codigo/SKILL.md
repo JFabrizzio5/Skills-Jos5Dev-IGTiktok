@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [El comentario cuenta lo que el código no puede](reglas/13-el-comentario-cuenta-lo-que-el-codigo.md)
 - [Ten a la mano cómo regresar](reglas/14-ten-a-la-mano-como-regresar.md)
 - [Lee el error completo](reglas/15-lee-el-error-completo.md)
+- [Dibuja el flujo en una hoja](reglas/16-dibuja-el-flujo-en-una-hoja.md)
