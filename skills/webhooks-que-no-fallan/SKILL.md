@@ -38,3 +38,4 @@ Abre solo las que apliquen al caso.
 - [Contesta el código correcto](reglas/15-contesta-el-codigo-correcto.md)
 - [Usa HTTPS](reglas/16-usa-https.md)
 - [Un secreto por ambiente](reglas/17-un-secreto-por-ambiente.md)
+- [Cambia el secreto sin cortar el servicio](reglas/18-cambia-el-secreto-sin-cortar-el-servicio.md)
