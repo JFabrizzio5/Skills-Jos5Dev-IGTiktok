@@ -28,3 +28,4 @@ Abre solo las que apliquen al caso.
 - [Separa construir de ejecutar](reglas/05-separa-construir-de-ejecutar.md)
 - [No corras como root](reglas/06-no-corras-como-root.md)
 - [Los datos van en un volumen](reglas/07-los-datos-van-en-un-volumen.md)
+- [Un volumen no es un respaldo](reglas/08-un-volumen-no-es-un-respaldo.md)
