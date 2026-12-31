@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [Encuentra las consultas repetidas](reglas/17-encuentra-las-consultas-repetidas.md)
 - [Activa el registro de lentas](reglas/18-activa-el-registro-de-lentas.md)
 - [Mide antes y después](reglas/19-mide-antes-y-despues.md)
+- [Deja escrito para qué es](reglas/20-deja-escrito-para-que-es.md)
