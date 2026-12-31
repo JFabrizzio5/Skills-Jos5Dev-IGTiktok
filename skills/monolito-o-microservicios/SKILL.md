@@ -37,3 +37,4 @@ Abre solo las que apliquen al caso.
 - [Automatiza antes de dividir](reglas/14-automatiza-antes-de-dividir.md)
 - [Saca una pieza a la vez](reglas/15-saca-una-pieza-a-la-vez.md)
 - [Que una falla no tire a las demás](reglas/16-que-una-falla-no-tire-a-las.md)
+- [No separes por tecnología](reglas/17-no-separes-por-tecnologia.md)
