@@ -38,3 +38,4 @@ Abre solo las que apliquen al caso.
 - [Limita la memoria](reglas/15-limita-la-memoria.md)
 - [Controla el tamaño de los registros](reglas/16-controla-el-tamano-de-los-registros.md)
 - [Mira los registros antes de reiniciar](reglas/17-mira-los-registros-antes-de-reiniciar.md)
+- [Cuidado al limpiar](reglas/18-cuidado-al-limpiar.md)
