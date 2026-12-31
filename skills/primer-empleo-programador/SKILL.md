@@ -33,3 +33,4 @@ Abre solo las que apliquen al caso.
 - [Di «yo» cuando fuiste tú](reglas/10-di-yo-cuando-fuiste-tu.md)
 - [Adapta el CV a la vacante](reglas/11-adapta-el-cv-a-la-vacante.md)
 - [Pon resultados que puedas comprobar](reglas/12-pon-resultados-que-puedas-comprobar.md)
+- [No escribas porcentajes de habilidad](reglas/13-no-escribas-porcentajes-de-habilidad.md)
