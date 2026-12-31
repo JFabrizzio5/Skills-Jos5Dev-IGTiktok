@@ -32,3 +32,4 @@ Abre solo las que apliquen al caso.
 - [Guarda el aviso original](reglas/09-guarda-el-aviso-original.md)
 - [Ten forma de volver a procesar](reglas/10-ten-forma-de-volver-a-procesar.md)
 - [Reintenta con pausas crecientes](reglas/11-reintenta-con-pausas-crecientes.md)
+- [Aparta los que nunca pasan](reglas/12-aparta-los-que-nunca-pasan.md)
