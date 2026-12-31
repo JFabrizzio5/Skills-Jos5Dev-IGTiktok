@@ -38,3 +38,4 @@ Abre solo las que apliquen al caso.
 - [Créalo sin detener el servicio](reglas/15-crealo-sin-detener-el-servicio.md)
 - [Actualiza las estadísticas](reglas/16-actualiza-las-estadisticas.md)
 - [Encuentra las consultas repetidas](reglas/17-encuentra-las-consultas-repetidas.md)
+- [Activa el registro de lentas](reglas/18-activa-el-registro-de-lentas.md)
