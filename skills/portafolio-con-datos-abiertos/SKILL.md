@@ -26,3 +26,4 @@ Abre solo las que apliquen al caso.
 - [Lee las condiciones de uso](reglas/03-lee-las-condiciones-de-uso.md)
 - [Guarda la llave fuera del código](reglas/04-guarda-la-llave-fuera-del-codigo.md)
 - [Respeta el ritmo de actualización](reglas/05-respeta-el-ritmo-de-actualizacion.md)
+- [Aprende el formato](reglas/06-aprende-el-formato.md)
