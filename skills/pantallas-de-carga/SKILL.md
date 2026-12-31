@@ -68,3 +68,4 @@ Abre solo las que apliquen al caso.
 - [Bloquea el botón mientras guarda](reglas/10-bloquea-el-boton-mientras-guarda.md)
 - [Conserva lo que ya se veía](reglas/11-conserva-lo-que-ya-se-veia.md)
 - [Solo carga lo que cambia](reglas/12-solo-carga-lo-que-cambia.md)
+- [Avisa también a lectores de pantalla](reglas/13-avisa-tambien-a-lectores-de-pantalla.md)
