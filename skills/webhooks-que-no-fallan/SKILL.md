@@ -1,0 +1,22 @@
+---
+name: webhooks-que-no-fallan
+description: Diseña o revisa la recepción de webhooks: firma, repetidos, desorden, reintentos y conciliación. Úsala cuando digan "ya pagaron y el sistema no se enteró", "me llegó doble", "recibir avisos de pagos" o "mi webhook falla".
+---
+
+# Webhooks que no fallan
+
+## Pasos
+
+1. Lee la documentación del proveedor: firma, reintentos y tiempos.
+2. Sigue un aviso desde que llega hasta su efecto final.
+3. Revisa primero firma y repetidos: ahí se pierde dinero.
+4. Prueba el mismo evento dos veces, tarde y en desorden.
+5. Deja una alerta y una conciliación.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.
