@@ -57,3 +57,4 @@ sin índice, traer mil registros para enseñar diez o pedir lo mismo en cada pan
 Abre solo las que apliquen al caso.
 
 - [Lo que tarda menos de un segundo no lleva aviso](reglas/01-lo-que-tarda-menos-de-un-segundo.md)
+- [Skeleton cuando ya sabes la forma](reglas/02-skeleton-cuando-ya-sabes-la-forma.md)
