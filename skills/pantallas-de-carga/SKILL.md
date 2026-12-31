@@ -63,3 +63,4 @@ Abre solo las que apliquen al caso.
 - [El skeleton mide lo mismo que el contenido](reglas/05-el-skeleton-mide-lo-mismo-que-el.md)
 - [El porcentaje no se inventa](reglas/06-el-porcentaje-no-se-inventa.md)
 - [Toda carga termina en datos, vacío o error](reglas/07-toda-carga-termina-en-datos-vacio-o.md)
+- [El error trae botón de reintentar](reglas/08-el-error-trae-boton-de-reintentar.md)
