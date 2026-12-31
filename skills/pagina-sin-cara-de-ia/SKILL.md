@@ -29,3 +29,4 @@ Abre solo las que apliquen al caso.
 - [Dale una referencia que te guste](reglas/06-dale-una-referencia-que-te-guste.md)
 - [Usa fotos tuyas](reglas/07-usa-fotos-tuyas.md)
 - [Un solo botón principal](reglas/08-un-solo-boton-principal.md)
+- [El botón dice qué va a pasar](reglas/09-el-boton-dice-que-va-a-pasar.md)
