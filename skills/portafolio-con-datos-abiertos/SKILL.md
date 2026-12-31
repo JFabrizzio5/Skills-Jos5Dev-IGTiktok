@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [Guarda datos de ejemplo](reglas/17-guarda-datos-de-ejemplo.md)
 - [Prueba con respuestas raras](reglas/18-prueba-con-respuestas-raras.md)
 - [Cuenta qué decidiste](reglas/19-cuenta-que-decidiste.md)
+- [Publica una versión que abra](reglas/20-publica-una-version-que-abra.md)
