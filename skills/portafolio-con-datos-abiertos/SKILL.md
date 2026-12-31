@@ -30,3 +30,4 @@ Abre solo las que apliquen al caso.
 - [Separa lo fijo de lo que se mueve](reglas/07-separa-lo-fijo-de-lo-que-se.md)
 - [Convierte bien la hora](reglas/08-convierte-bien-la-hora.md)
 - [Enseña de cuándo es el dato](reglas/09-ensena-de-cuando-es-el-dato.md)
+- [Contempla que la fuente se caiga](reglas/10-contempla-que-la-fuente-se-caiga.md)
