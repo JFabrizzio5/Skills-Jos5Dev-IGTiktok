@@ -32,3 +32,4 @@ Abre solo las que apliquen al caso.
 - [Dentro del contenedor, localhost es él mismo](reglas/09-dentro-del-contenedor-localhost-es-el-mismo.md)
 - [Escucha en todas las interfaces](reglas/10-escucha-en-todas-las-interfaces.md)
 - [No publiques puertos de más](reglas/11-no-publiques-puertos-de-mas.md)
+- [Agrega una revisión de salud](reglas/12-agrega-una-revision-de-salud.md)
