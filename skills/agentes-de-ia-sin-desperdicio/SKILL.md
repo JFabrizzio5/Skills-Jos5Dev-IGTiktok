@@ -26,3 +26,4 @@ Abre solo las que apliquen al caso.
 - [Reparte solo lo que es independiente](reglas/03-reparte-solo-lo-que-es-independiente.md)
 - [Da un encargo completo](reglas/04-da-un-encargo-completo.md)
 - [Pide un formato de salida](reglas/05-pide-un-formato-de-salida.md)
+- [Define cuándo se termina](reglas/06-define-cuando-se-termina.md)
