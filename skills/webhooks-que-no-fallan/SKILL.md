@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [Un secreto por ambiente](reglas/17-un-secreto-por-ambiente.md)
 - [Cambia el secreto sin cortar el servicio](reglas/18-cambia-el-secreto-sin-cortar-el-servicio.md)
 - [Ignora con calma lo que no conoces](reglas/19-ignora-con-calma-lo-que-no-conoces.md)
+- [Prueba repetidos, tarde y en desorden](reglas/20-prueba-repetidos-tarde-y-en-desorden.md)
