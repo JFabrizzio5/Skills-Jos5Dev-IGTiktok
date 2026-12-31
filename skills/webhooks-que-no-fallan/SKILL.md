@@ -26,3 +26,4 @@ Abre solo las que apliquen al caso.
 - [Usa el cuerpo original para la firma](reglas/03-usa-el-cuerpo-original-para-la-firma.md)
 - [Compara la firma en tiempo constante](reglas/04-compara-la-firma-en-tiempo-constante.md)
 - [El mismo aviso puede llegar dos veces](reglas/05-el-mismo-aviso-puede-llegar-dos-veces.md)
+- [No confíes en el orden](reglas/06-no-confies-en-el-orden.md)
