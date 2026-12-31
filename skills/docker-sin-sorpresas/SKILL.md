@@ -24,3 +24,4 @@ Abre solo las que apliquen al caso.
 - [Fija la versión de la imagen base](reglas/01-fija-la-version-de-la-imagen-base.md)
 - [Copia primero las dependencias](reglas/02-copia-primero-las-dependencias.md)
 - [Usa un `.dockerignore`](reglas/03-usa-un-dockerignore.md)
+- [Los secretos no van en la imagen](reglas/04-los-secretos-no-van-en-la-imagen.md)
