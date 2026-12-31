@@ -39,3 +39,4 @@ Abre solo las que apliquen al caso.
 - [Que una falla no tire a las demás](reglas/16-que-una-falla-no-tire-a-las.md)
 - [No separes por tecnología](reglas/17-no-separes-por-tecnologia.md)
 - [Calcula el costo completo](reglas/18-calcula-el-costo-completo.md)
+- [Escribe la señal que te haría separar](reglas/19-escribe-la-senal-que-te-haria-separar.md)
