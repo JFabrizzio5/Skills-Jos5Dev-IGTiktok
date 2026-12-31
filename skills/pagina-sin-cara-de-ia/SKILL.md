@@ -30,3 +30,4 @@ Abre solo las que apliquen al caso.
 - [Usa fotos tuyas](reglas/07-usa-fotos-tuyas.md)
 - [Un solo botón principal](reglas/08-un-solo-boton-principal.md)
 - [El botón dice qué va a pasar](reglas/09-el-boton-dice-que-va-a-pasar.md)
+- [No inventes testimonios](reglas/10-no-inventes-testimonios.md)
