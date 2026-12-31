@@ -38,3 +38,4 @@ Abre solo las que apliquen al caso.
 - [Acepta la pista](reglas/15-acepta-la-pista.md)
 - [Prepara preguntas para ellos](reglas/16-prepara-preguntas-para-ellos.md)
 - [Revisa tu perfil como si fueras otra persona](reglas/17-revisa-tu-perfil-como-si-fueras-otra.md)
+- [Pide retroalimentación si te rechazan](reglas/18-pide-retroalimentacion-si-te-rechazan.md)
