@@ -26,3 +26,4 @@ Abre solo las que apliquen al caso.
 - [Usa un `.dockerignore`](reglas/03-usa-un-dockerignore.md)
 - [Los secretos no van en la imagen](reglas/04-los-secretos-no-van-en-la-imagen.md)
 - [Separa construir de ejecutar](reglas/05-separa-construir-de-ejecutar.md)
+- [No corras como root](reglas/06-no-corras-como-root.md)
