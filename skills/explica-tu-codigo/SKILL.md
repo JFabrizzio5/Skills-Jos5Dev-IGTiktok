@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [Ubica dónde se guardan los permisos](reglas/17-ubica-donde-se-guardan-los-permisos.md)
 - [Sabe decir qué no sabes](reglas/18-sabe-decir-que-no-sabes.md)
 - [Prepárate para la revisión](reglas/19-preparate-para-la-revision.md)
+- [Borra lo que nadie usa](reglas/20-borra-lo-que-nadie-usa.md)
