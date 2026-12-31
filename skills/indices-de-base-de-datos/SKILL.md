@@ -28,3 +28,4 @@ Abre solo las que apliquen al caso.
 - [Cuidado con el comodín al inicio](reglas/05-cuidado-con-el-comodin-al-inicio.md)
 - [Compara con el mismo tipo](reglas/06-compara-con-el-mismo-tipo.md)
 - [Cada índice cuesta al escribir](reglas/07-cada-indice-cuesta-al-escribir.md)
+- [Quita los repetidos](reglas/08-quita-los-repetidos.md)
