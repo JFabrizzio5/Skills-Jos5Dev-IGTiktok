@@ -31,3 +31,4 @@ Abre solo las que apliquen al caso.
 - [Comprueba con herramientas, no con confianza](reglas/08-comprueba-con-herramientas-no-con-confianza.md)
 - [Quien revisa no debe saber tu respuesta](reglas/09-quien-revisa-no-debe-saber-tu-respuesta.md)
 - [Un archivo, un dueño](reglas/10-un-archivo-un-dueno.md)
+- [Da solo los permisos necesarios](reglas/11-da-solo-los-permisos-necesarios.md)
