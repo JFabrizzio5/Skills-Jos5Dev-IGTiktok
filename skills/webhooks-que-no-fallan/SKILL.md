@@ -28,3 +28,4 @@ Abre solo las que apliquen al caso.
 - [El mismo aviso puede llegar dos veces](reglas/05-el-mismo-aviso-puede-llegar-dos-veces.md)
 - [No confíes en el orden](reglas/06-no-confies-en-el-orden.md)
 - [Confirma lo importante con el proveedor](reglas/07-confirma-lo-importante-con-el-proveedor.md)
+- [Compara monto y moneda](reglas/08-compara-monto-y-moneda.md)
