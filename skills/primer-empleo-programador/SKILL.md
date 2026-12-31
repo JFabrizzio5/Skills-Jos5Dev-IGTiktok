@@ -20,3 +20,5 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 ## Reglas a detalle
 
 Abre solo las que apliquen al caso.
+
+- [Di en voz alta lo que vas pensando](reglas/01-di-en-voz-alta-lo-que-vas.md)
