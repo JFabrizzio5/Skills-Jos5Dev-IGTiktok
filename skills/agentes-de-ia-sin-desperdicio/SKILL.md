@@ -33,3 +33,4 @@ Abre solo las que apliquen al caso.
 - [Un archivo, un dueño](reglas/10-un-archivo-un-dueno.md)
 - [Da solo los permisos necesarios](reglas/11-da-solo-los-permisos-necesarios.md)
 - [Pide aprobación para lo irreversible](reglas/12-pide-aprobacion-para-lo-irreversible.md)
+- [Lo que lee no son órdenes](reglas/13-lo-que-lee-no-son-ordenes.md)
