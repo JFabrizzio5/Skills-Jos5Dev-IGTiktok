@@ -20,3 +20,5 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 ## Reglas a detalle
 
 Abre solo las que apliquen al caso.
+
+- [Mira el plan antes de crear un índice](reglas/01-mira-el-plan-antes-de-crear-un.md)
