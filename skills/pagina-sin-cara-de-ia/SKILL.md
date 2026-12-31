@@ -20,3 +20,5 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 ## Reglas a detalle
 
 Abre solo las que apliquen al caso.
+
+- [Quita la pastillita de arriba del título](reglas/01-quita-la-pastillita-de-arriba-del-titulo.md)
