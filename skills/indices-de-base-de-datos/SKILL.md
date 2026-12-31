@@ -29,3 +29,4 @@ Abre solo las que apliquen al caso.
 - [Compara con el mismo tipo](reglas/06-compara-con-el-mismo-tipo.md)
 - [Cada índice cuesta al escribir](reglas/07-cada-indice-cuesta-al-escribir.md)
 - [Quita los repetidos](reglas/08-quita-los-repetidos.md)
+- [Pide solo las columnas que ocupas](reglas/09-pide-solo-las-columnas-que-ocupas.md)
