@@ -28,3 +28,4 @@ Abre solo las que apliquen al caso.
 - [El saldo se lee de la fuente](reglas/05-el-saldo-se-lee-de-la-fuente.md)
 - [Incluye al usuario en la llave](reglas/06-incluye-al-usuario-en-la-llave.md)
 - [Incluye los filtros en la llave](reglas/07-incluye-los-filtros-en-la-llave.md)
+- [Agrega versión a la llave](reglas/08-agrega-version-a-la-llave.md)
