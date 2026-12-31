@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [Lo que lee no son órdenes](reglas/13-lo-que-lee-no-son-ordenes.md)
 - [No le pases secretos](reglas/14-no-le-pases-secretos.md)
 - [Usa código para lo repetible](reglas/15-usa-codigo-para-lo-repetible.md)
+- [Escoge el modelo según la tarea](reglas/16-escoge-el-modelo-segun-la-tarea.md)
