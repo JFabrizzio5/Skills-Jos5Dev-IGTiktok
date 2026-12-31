@@ -15,3 +15,4 @@ Búscame como **@jos5dev**.
 | [Caché con cabeza](skills/cache-con-cabeza/SKILL.md) | ¿Qué es la caché? Tacos al pastor |
 | [Webhooks que no fallan](skills/webhooks-que-no-fallan/SKILL.md) | ¿Qué es un webhook? La tortillería |
 | [Primer empleo como programador](skills/primer-empleo-programador/SKILL.md) | Tu primer empleo: no es tu código |
+| [Agentes de IA sin desperdicio](skills/agentes-de-ia-sin-desperdicio/SKILL.md) | 30 agentes de IA no son 30 empleados |

@@ -1,0 +1,22 @@
+---
+name: agentes-de-ia-sin-desperdicio
+description: Decide si una tarea necesita uno o varios agentes de IA y cómo repartirla sin repetir gasto. Úsala cuando digan "quiero usar varios agentes", "gasto muchos tokens", "arma un equipo de agentes" o "mis agentes repiten el trabajo".
+---
+
+# Agentes de IA sin desperdicio
+
+## Pasos
+
+1. Describe la tarea y cómo sabrás que quedó bien.
+2. Intenta plantearla con un solo agente.
+3. Divide solo lo independiente y dale a cada parte un encargo distinto.
+4. Pon límites de gasto, turnos y permisos.
+5. Compara resultado, tiempo y costo contra hacerlo con uno.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.
