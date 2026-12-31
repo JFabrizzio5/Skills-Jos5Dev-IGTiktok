@@ -30,3 +30,4 @@ Abre solo las que apliquen al caso.
 - [Incluye los filtros en la llave](reglas/07-incluye-los-filtros-en-la-llave.md)
 - [Agrega versión a la llave](reglas/08-agrega-version-a-la-llave.md)
 - [Que no caduquen todas juntas](reglas/09-que-no-caduquen-todas-juntas.md)
+- [Que uno solo la vuelva a llenar](reglas/10-que-uno-solo-la-vuelva-a-llenar.md)
