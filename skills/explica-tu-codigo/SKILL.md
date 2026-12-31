@@ -32,3 +32,4 @@ Abre solo las que apliquen al caso.
 - [Escribe la prueba tú](reglas/09-escribe-la-prueba-tu.md)
 - [Pregunta qué pasa si llega vacío](reglas/10-pregunta-que-pasa-si-llega-vacio.md)
 - [Entiende cada dependencia nueva](reglas/11-entiende-cada-dependencia-nueva.md)
+- [Cambia los nombres que no dicen nada](reglas/12-cambia-los-nombres-que-no-dicen-nada.md)
