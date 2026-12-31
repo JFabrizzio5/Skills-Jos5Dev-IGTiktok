@@ -35,3 +35,4 @@ Abre solo las que apliquen al caso.
 - [Pon resultados que puedas comprobar](reglas/12-pon-resultados-que-puedas-comprobar.md)
 - [No escribas porcentajes de habilidad](reglas/13-no-escribas-porcentajes-de-habilidad.md)
 - [Practica explicar a alguien que no programa](reglas/14-practica-explicar-a-alguien-que-no-programa.md)
+- [Acepta la pista](reglas/15-acepta-la-pista.md)
