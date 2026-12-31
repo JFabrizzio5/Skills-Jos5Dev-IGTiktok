@@ -25,3 +25,4 @@ Abre solo las que apliquen al caso.
 - [Averigua quién lo usa](reglas/02-averigua-quien-lo-usa.md)
 - [Copia lo que corre de verdad](reglas/03-copia-lo-que-corre-de-verdad.md)
 - [Escribe pruebas de lo que hace hoy](reglas/04-escribe-pruebas-de-lo-que-hace-hoy.md)
+- [No lo reescribas completo](reglas/05-no-lo-reescribas-completo.md)
