@@ -37,3 +37,4 @@ Abre solo las que apliquen al caso.
 - [Decide qué pasa si se cae](reglas/14-decide-que-pasa-si-se-cae.md)
 - [Limita la memoria](reglas/15-limita-la-memoria.md)
 - [Controla el tamaño de los registros](reglas/16-controla-el-tamano-de-los-registros.md)
+- [Mira los registros antes de reiniciar](reglas/17-mira-los-registros-antes-de-reiniciar.md)
