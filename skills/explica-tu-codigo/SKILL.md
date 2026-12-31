@@ -30,3 +30,4 @@ Abre solo las que apliquen al caso.
 - [Rompe algo a propósito](reglas/07-rompe-algo-a-proposito.md)
 - [Predice antes de ejecutar](reglas/08-predice-antes-de-ejecutar.md)
 - [Escribe la prueba tú](reglas/09-escribe-la-prueba-tu.md)
+- [Pregunta qué pasa si llega vacío](reglas/10-pregunta-que-pasa-si-llega-vacio.md)
