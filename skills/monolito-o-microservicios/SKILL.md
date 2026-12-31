@@ -1,0 +1,22 @@
+---
+name: monolito-o-microservicios
+description: Ayuda a decidir entre monolito modular y microservicios según equipo, carga y negocio. Úsala cuando digan "¿uso microservicios?", "cómo divido mi sistema", "mi monolito ya no aguanta" o "revisa mi arquitectura".
+---
+
+# Monolito o microservicios
+
+## Pasos
+
+1. Pregunta cuántos usuarios hay, cuántas personas lo mantienen y qué duele hoy.
+2. Ubica las áreas del negocio y qué datos usa cada una.
+3. Propón primero la opción más simple que resuelva el problema.
+4. Di qué se gana, qué se pierde y qué señal haría cambiar de idea.
+5. Si hay que separar, saca una sola pieza y mide.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.

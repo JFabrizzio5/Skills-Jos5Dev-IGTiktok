@@ -16,3 +16,4 @@ Búscame como **@jos5dev**.
 | [Webhooks que no fallan](skills/webhooks-que-no-fallan/SKILL.md) | ¿Qué es un webhook? La tortillería |
 | [Primer empleo como programador](skills/primer-empleo-programador/SKILL.md) | Tu primer empleo: no es tu código |
 | [Agentes de IA sin desperdicio](skills/agentes-de-ia-sin-desperdicio/SKILL.md) | 30 agentes de IA no son 30 empleados |
+| [Monolito o microservicios](skills/monolito-o-microservicios/SKILL.md) | Los microservicios te pueden echar a perder el sistema |
