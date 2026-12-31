@@ -22,3 +22,4 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 Abre solo las que apliquen al caso.
 
 - [Guarda lo que se pide a cada rato](reglas/01-guarda-lo-que-se-pide-a-cada.md)
+- [Primero arregla la consulta](reglas/02-primero-arregla-la-consulta.md)
