@@ -23,3 +23,4 @@ Abre solo las que apliquen al caso.
 
 - [Di en voz alta lo que vas pensando](reglas/01-di-en-voz-alta-lo-que-vas.md)
 - [Explica por qué escogiste cada tecnología](reglas/02-explica-por-que-escogiste-cada-tecnologia.md)
+- [No inventes experiencia](reglas/03-no-inventes-experiencia.md)
