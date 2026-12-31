@@ -20,3 +20,5 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 ## Reglas a detalle
 
 Abre solo las que apliquen al caso.
+
+- [Haz un respaldo y prueba restaurarlo](reglas/01-haz-un-respaldo-y-prueba-restaurarlo.md)
