@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [Aprovecha la del navegador](reglas/17-aprovecha-la-del-navegador.md)
 - [Lo privado no va en cachés compartidas](reglas/18-lo-privado-no-va-en-caches-compartidas.md)
 - [Protégela con contraseña y red interna](reglas/19-protegela-con-contrasena-y-red-interna.md)
+- [Di qué tan viejo es el dato](reglas/20-di-que-tan-viejo-es-el-dato.md)
