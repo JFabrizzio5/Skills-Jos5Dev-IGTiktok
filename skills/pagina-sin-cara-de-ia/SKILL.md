@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [Que el texto se pueda leer](reglas/13-que-el-texto-se-pueda-leer.md)
 - [Anima solo lo que ayuda](reglas/14-anima-solo-lo-que-ayuda.md)
 - [Contesta las dudas de verdad](reglas/15-contesta-las-dudas-de-verdad.md)
+- [Pon cómo encontrarte](reglas/16-pon-como-encontrarte.md)
