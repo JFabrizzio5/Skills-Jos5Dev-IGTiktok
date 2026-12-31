@@ -34,3 +34,4 @@ Abre solo las que apliquen al caso.
 - [No publiques puertos de más](reglas/11-no-publiques-puertos-de-mas.md)
 - [Agrega una revisión de salud](reglas/12-agrega-una-revision-de-salud.md)
 - [Espera a que la base esté lista](reglas/13-espera-a-que-la-base-este-lista.md)
+- [Decide qué pasa si se cae](reglas/14-decide-que-pasa-si-se-cae.md)
