@@ -34,3 +34,4 @@ Abre solo las que apliquen al caso.
 - [Reintenta con pausas crecientes](reglas/11-reintenta-con-pausas-crecientes.md)
 - [Aparta los que nunca pasan](reglas/12-aparta-los-que-nunca-pasan.md)
 - [Revisa si dejaron de llegar](reglas/13-revisa-si-dejaron-de-llegar.md)
+- [Haz una conciliación](reglas/14-haz-una-conciliacion.md)
