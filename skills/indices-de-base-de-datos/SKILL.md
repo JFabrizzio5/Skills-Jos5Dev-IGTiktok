@@ -37,3 +37,4 @@ Abre solo las que apliquen al caso.
 - [Prueba con muchos datos](reglas/14-prueba-con-muchos-datos.md)
 - [Créalo sin detener el servicio](reglas/15-crealo-sin-detener-el-servicio.md)
 - [Actualiza las estadísticas](reglas/16-actualiza-las-estadisticas.md)
+- [Encuentra las consultas repetidas](reglas/17-encuentra-las-consultas-repetidas.md)
