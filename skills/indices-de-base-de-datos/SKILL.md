@@ -26,3 +26,4 @@ Abre solo las que apliquen al caso.
 - [El orden de las columnas importa](reglas/03-el-orden-de-las-columnas-importa.md)
 - [No envuelvas la columna en una función](reglas/04-no-envuelvas-la-columna-en-una-funcion.md)
 - [Cuidado con el comodín al inicio](reglas/05-cuidado-con-el-comodin-al-inicio.md)
+- [Compara con el mismo tipo](reglas/06-compara-con-el-mismo-tipo.md)
