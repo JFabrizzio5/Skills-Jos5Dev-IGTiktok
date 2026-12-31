@@ -32,3 +32,4 @@ Abre solo las que apliquen al caso.
 - [Que no caduquen todas juntas](reglas/09-que-no-caduquen-todas-juntas.md)
 - [Que uno solo la vuelva a llenar](reglas/10-que-uno-solo-la-vuelva-a-llenar.md)
 - [La app debe vivir sin ella](reglas/11-la-app-debe-vivir-sin-ella.md)
+- [No la uses como base de datos](reglas/12-no-la-uses-como-base-de-datos.md)
