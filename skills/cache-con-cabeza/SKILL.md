@@ -29,3 +29,4 @@ Abre solo las que apliquen al caso.
 - [Incluye al usuario en la llave](reglas/06-incluye-al-usuario-en-la-llave.md)
 - [Incluye los filtros en la llave](reglas/07-incluye-los-filtros-en-la-llave.md)
 - [Agrega versión a la llave](reglas/08-agrega-version-a-la-llave.md)
+- [Que no caduquen todas juntas](reglas/09-que-no-caduquen-todas-juntas.md)
