@@ -1,0 +1,22 @@
+---
+name: explica-tu-codigo
+description: Ayuda a entender y defender código hecho con IA o heredado, sin dar la respuesta de inmediato. Úsala cuando digan "no entiendo mi código", "me van a preguntar qué hice", "ayúdame a preparar la revisión", "explícame este proyecto" o "vibecodeé esto".
+---
+
+# Explica tu código
+
+## Pasos
+
+1. Pide que escoja una función o pantalla, no todo el proyecto.
+2. Pídele que la explique con sus palabras antes de explicarla tú.
+3. Haz una pregunta a la vez: qué entra, qué sale, qué pasa si falla y por qué así.
+4. Marca lo que no pudo contestar: eso es lo que toca estudiar.
+5. Deja una nota en `decisiones/` con lo que quedó claro.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.
