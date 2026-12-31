@@ -40,3 +40,12 @@ Abre Claude Code en tu proyecto y pídelo normal:
 - «Ayúdame a entender este código antes de la revisión»
 
 Cada skill trae pasos y reglas cortas. Claude abre solo las que aplican.
+
+## Proponer una regla
+
+Abre un issue con el problema, por qué importa, qué se hace mal y qué harías tú. Antes de mandar un cambio corre:
+
+```bash
+python3 pruebas/valida.py
+python3 -m unittest discover pruebas
+```
