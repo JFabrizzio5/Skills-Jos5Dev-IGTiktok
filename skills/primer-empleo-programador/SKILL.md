@@ -25,3 +25,4 @@ Abre solo las que apliquen al caso.
 - [Explica por qué escogiste cada tecnología](reglas/02-explica-por-que-escogiste-cada-tecnologia.md)
 - [No inventes experiencia](reglas/03-no-inventes-experiencia.md)
 - [Pregunta antes de empezar la prueba](reglas/04-pregunta-antes-de-empezar-la-prueba.md)
+- [Empieza con algo simple que funcione](reglas/05-empieza-con-algo-simple-que-funcione.md)
