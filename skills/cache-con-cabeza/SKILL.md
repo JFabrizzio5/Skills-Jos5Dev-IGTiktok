@@ -34,3 +34,4 @@ Abre solo las que apliquen al caso.
 - [La app debe vivir sin ella](reglas/11-la-app-debe-vivir-sin-ella.md)
 - [No la uses como base de datos](reglas/12-no-la-uses-como-base-de-datos.md)
 - [Limita la memoria](reglas/13-limita-la-memoria.md)
+- [Mide si de verdad acierta](reglas/14-mide-si-de-verdad-acierta.md)
