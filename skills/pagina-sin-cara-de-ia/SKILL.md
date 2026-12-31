@@ -1,0 +1,22 @@
+---
+name: pagina-sin-cara-de-ia
+description: Revisa una página web y quita lo que la hace ver generada: pastillitas, degradados sin motivo, tarjetas con emoji, texto de comercial y descuidos en el celular. Úsala cuando digan "mi página se ve hecha con IA", "revisa mi landing", "que no se vea genérica" o antes de publicar un sitio.
+---
+
+# Página sin cara de IA
+
+## Pasos
+
+1. Abre la página en el celular y en la computadora. Si hay código, corre `python scripts/revisa.py <carpeta>`.
+2. Pregunta qué vende, a quién y qué lo hace distinto. No lo inventes.
+3. Entrega una lista con lo que hay hoy, por qué se nota y el cambio propuesto.
+4. Cambia primero el texto, después el orden y al final los adornos.
+5. Vuelve a revisarla en el celular.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.

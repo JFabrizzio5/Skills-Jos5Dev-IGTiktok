@@ -9,3 +9,4 @@ Búscame como **@jos5dev**.
 | Skill | Video |
 |---|---|
 | [Pantallas de carga](skills/pantallas-de-carga/SKILL.md) | ¿Spinner o skeleton? |
+| [Página sin cara de IA](skills/pagina-sin-cara-de-ia/SKILL.md) | 5 trucos para que tu página no se vea hecha con IA |
