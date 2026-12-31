@@ -29,3 +29,4 @@ Abre solo las que apliquen al caso.
 - [Sigue un dato de principio a fin](reglas/06-sigue-un-dato-de-principio-a-fin.md)
 - [Rompe algo a propósito](reglas/07-rompe-algo-a-proposito.md)
 - [Predice antes de ejecutar](reglas/08-predice-antes-de-ejecutar.md)
+- [Escribe la prueba tú](reglas/09-escribe-la-prueba-tu.md)
