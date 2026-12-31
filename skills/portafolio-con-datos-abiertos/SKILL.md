@@ -35,3 +35,4 @@ Abre solo las que apliquen al caso.
 - [Empieza con una sola ruta](reglas/12-empieza-con-una-sola-ruta.md)
 - [Hazlo para el celular](reglas/13-hazlo-para-el-celular.md)
 - [No dependas solo del color](reglas/14-no-dependas-solo-del-color.md)
+- [Pide la ubicación solo si hace falta](reglas/15-pide-la-ubicacion-solo-si-hace-falta.md)
