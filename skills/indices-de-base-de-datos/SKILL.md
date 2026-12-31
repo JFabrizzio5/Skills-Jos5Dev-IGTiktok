@@ -31,3 +31,4 @@ Abre solo las que apliquen al caso.
 - [Quita los repetidos](reglas/08-quita-los-repetidos.md)
 - [Pide solo las columnas que ocupas](reglas/09-pide-solo-las-columnas-que-ocupas.md)
 - [Pocos valores distintos ayudan poco](reglas/10-pocos-valores-distintos-ayudan-poco.md)
+- [Evita saltarte miles de renglones](reglas/11-evita-saltarte-miles-de-renglones.md)
