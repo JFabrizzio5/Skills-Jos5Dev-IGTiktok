@@ -1,0 +1,22 @@
+---
+name: cache-con-cabeza
+description: Decide qué guardar en caché, por cuánto tiempo y cuándo borrarlo. Úsala cuando digan "mi sistema está lento", "pon Redis", "salen datos viejos", "cómo invalido la caché" o antes de pagar un servidor más grande.
+---
+
+# Caché con cabeza
+
+## Pasos
+
+1. Mide qué consulta se repite y cuánto tarda.
+2. Revisa si se arregla sin caché.
+3. Pregunta qué tan viejo puede ser el dato sin causar problemas.
+4. Define llave, caducidad y evento que la borra.
+5. Prueba con la caché vacía, llena, vencida y apagada.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.

@@ -12,3 +12,4 @@ Búscame como **@jos5dev**.
 | [Página sin cara de IA](skills/pagina-sin-cara-de-ia/SKILL.md) | 5 trucos para que tu página no se vea hecha con IA |
 | [Explica tu código](skills/explica-tu-codigo/SKILL.md) | Tu código funciona… pero no sabes por qué |
 | [Docker sin sorpresas](skills/docker-sin-sorpresas/SKILL.md) | ¿Qué es Docker? El tóper del kínder |
+| [Caché con cabeza](skills/cache-con-cabeza/SKILL.md) | ¿Qué es la caché? Tacos al pastor |
