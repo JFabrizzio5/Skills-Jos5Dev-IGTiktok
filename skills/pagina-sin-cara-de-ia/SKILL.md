@@ -22,3 +22,4 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 Abre solo las que apliquen al caso.
 
 - [Quita la pastillita de arriba del título](reglas/01-quita-la-pastillita-de-arriba-del-titulo.md)
+- [Sin degradados porque sí](reglas/02-sin-degradados-porque-si.md)
