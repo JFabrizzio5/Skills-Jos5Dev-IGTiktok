@@ -20,3 +20,5 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 ## Reglas a detalle
 
 Abre solo las que apliquen al caso.
+
+- [Escoge un problema que tú tengas](reglas/01-escoge-un-problema-que-tu-tengas.md)
