@@ -17,3 +17,4 @@ Búscame como **@jos5dev**.
 | [Primer empleo como programador](skills/primer-empleo-programador/SKILL.md) | Tu primer empleo: no es tu código |
 | [Agentes de IA sin desperdicio](skills/agentes-de-ia-sin-desperdicio/SKILL.md) | 30 agentes de IA no son 30 empleados |
 | [Monolito o microservicios](skills/monolito-o-microservicios/SKILL.md) | Los microservicios te pueden echar a perder el sistema |
+| [Rescate de sistemas viejos](skills/rescate-de-sistemas-viejos/SKILL.md) | Hay gente haciendo dinero con lo que tú no querrías programar |

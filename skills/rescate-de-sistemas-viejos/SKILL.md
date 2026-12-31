@@ -1,0 +1,22 @@
+---
+name: rescate-de-sistemas-viejos
+description: Guía el rescate o la migración de un sistema antiguo sin detener al negocio. Úsala cuando digan "heredé un sistema viejo", "hay que migrar", "nadie sabe cómo funciona", "tiene años sin actualizar" o "reescribámoslo de cero".
+---
+
+# Rescate de sistemas viejos
+
+## Pasos
+
+1. Respalda y prueba la restauración antes de cambiar algo.
+2. Haz inventario: quién lo usa, qué corre solo y de qué depende.
+3. Ordena los riesgos por lo que le costaría al negocio.
+4. Reemplaza una parte y compárala con la anterior.
+5. Deja plan de regreso y documentación en cada paso.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.
