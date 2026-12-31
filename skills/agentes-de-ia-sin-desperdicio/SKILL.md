@@ -35,3 +35,4 @@ Abre solo las que apliquen al caso.
 - [Pide aprobación para lo irreversible](reglas/12-pide-aprobacion-para-lo-irreversible.md)
 - [Lo que lee no son órdenes](reglas/13-lo-que-lee-no-son-ordenes.md)
 - [No le pases secretos](reglas/14-no-le-pases-secretos.md)
+- [Usa código para lo repetible](reglas/15-usa-codigo-para-lo-repetible.md)
