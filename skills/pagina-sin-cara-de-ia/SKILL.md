@@ -23,3 +23,4 @@ Abre solo las que apliquen al caso.
 
 - [Quita la pastillita de arriba del título](reglas/01-quita-la-pastillita-de-arriba-del-titulo.md)
 - [Sin degradados porque sí](reglas/02-sin-degradados-porque-si.md)
+- [Las tarjetas con emoji no explican](reglas/03-las-tarjetas-con-emoji-no-explican.md)
