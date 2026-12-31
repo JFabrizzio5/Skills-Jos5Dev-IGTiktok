@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [Hazlo para el celular](reglas/13-hazlo-para-el-celular.md)
 - [No dependas solo del color](reglas/14-no-dependas-solo-del-color.md)
 - [Pide la ubicación solo si hace falta](reglas/15-pide-la-ubicacion-solo-si-hace-falta.md)
+- [Manda avisos solo a quien los pidió](reglas/16-manda-avisos-solo-a-quien-los-pidio.md)
