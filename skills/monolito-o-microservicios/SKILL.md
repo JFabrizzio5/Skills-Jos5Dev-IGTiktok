@@ -23,3 +23,4 @@ Abre solo las que apliquen al caso.
 
 - [Empieza con un monolito modular](reglas/01-empieza-con-un-monolito-modular.md)
 - [Separa por área del negocio](reglas/02-separa-por-area-del-negocio.md)
+- [Que un módulo no toque las tablas de otro](reglas/03-que-un-modulo-no-toque-las-tablas.md)
