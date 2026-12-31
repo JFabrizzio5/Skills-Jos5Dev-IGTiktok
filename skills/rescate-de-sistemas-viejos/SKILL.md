@@ -38,3 +38,4 @@ Abre solo las que apliquen al caso.
 - [Cierra primero lo más peligroso](reglas/15-cierra-primero-lo-mas-peligroso.md)
 - [Mide antes de decir que es lento](reglas/16-mide-antes-de-decir-que-es-lento.md)
 - [No cambies datos sin una copia](reglas/17-no-cambies-datos-sin-una-copia.md)
+- [Habla con quien lo opera](reglas/18-habla-con-quien-lo-opera.md)
