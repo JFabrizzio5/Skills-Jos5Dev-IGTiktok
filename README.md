@@ -20,3 +20,23 @@ Búscame como **@jos5dev**.
 | [Rescate de sistemas viejos](skills/rescate-de-sistemas-viejos/SKILL.md) | Hay gente haciendo dinero con lo que tú no querrías programar |
 | [Índices de base de datos](skills/indices-de-base-de-datos/SKILL.md) | Tu sistema va más lento con más datos |
 | [Portafolio con datos abiertos](skills/portafolio-con-datos-abiertos/SKILL.md) | ¿Cómo sabe la pantalla cuándo llega el Metrobús? |
+
+## Instalar
+
+```bash
+git clone https://github.com/JFabrizzio5/Skills-Jos5Dev-IGTiktok.git
+cd Skills-Jos5Dev-IGTiktok
+./instalar.sh
+```
+
+El instalador enlaza cada skill en `~/.claude/skills`. Si ya tienes una con el mismo nombre, no la toca. También puedes copiar solo la carpeta que quieras.
+
+## Usar
+
+Abre Claude Code en tu proyecto y pídelo normal:
+
+- «Revisa mis pantallas de carga»
+- «Mi página se ve hecha con IA, revísala»
+- «Ayúdame a entender este código antes de la revisión»
+
+Cada skill trae pasos y reglas cortas. Claude abre solo las que aplican.
