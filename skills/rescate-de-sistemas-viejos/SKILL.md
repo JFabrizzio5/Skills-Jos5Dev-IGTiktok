@@ -29,3 +29,4 @@ Abre solo las que apliquen al caso.
 - [Busca la regla del negocio escondida](reglas/06-busca-la-regla-del-negocio-escondida.md)
 - [Apunta de qué depende](reglas/07-apunta-de-que-depende.md)
 - [Sube de versión por pasos](reglas/08-sube-de-version-por-pasos.md)
+- [Saca los secretos del código](reglas/09-saca-los-secretos-del-codigo.md)
