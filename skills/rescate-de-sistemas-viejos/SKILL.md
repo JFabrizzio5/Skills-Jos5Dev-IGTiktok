@@ -22,3 +22,4 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 Abre solo las que apliquen al caso.
 
 - [Haz un respaldo y prueba restaurarlo](reglas/01-haz-un-respaldo-y-prueba-restaurarlo.md)
+- [Averigua quién lo usa](reglas/02-averigua-quien-lo-usa.md)
