@@ -23,3 +23,4 @@ Abre solo las que apliquen al caso.
 
 - [Responde rápido y trabaja después](reglas/01-responde-rapido-y-trabaja-despues.md)
 - [Verifica la firma](reglas/02-verifica-la-firma.md)
+- [Usa el cuerpo original para la firma](reglas/03-usa-el-cuerpo-original-para-la-firma.md)
