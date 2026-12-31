@@ -20,3 +20,5 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 ## Reglas a detalle
 
 Abre solo las que apliquen al caso.
+
+- [Guarda lo que se pide a cada rato](reglas/01-guarda-lo-que-se-pide-a-cada.md)
