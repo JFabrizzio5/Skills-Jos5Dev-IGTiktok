@@ -24,3 +24,4 @@ Abre solo las que apliquen al caso.
 - [Mira el plan antes de crear un índice](reglas/01-mira-el-plan-antes-de-crear-un.md)
 - [Indexa lo que buscas](reglas/02-indexa-lo-que-buscas.md)
 - [El orden de las columnas importa](reglas/03-el-orden-de-las-columnas-importa.md)
+- [No envuelvas la columna en una función](reglas/04-no-envuelvas-la-columna-en-una-funcion.md)
