@@ -33,3 +33,4 @@ Abre solo las que apliquen al caso.
 - [Revisa las tareas programadas](reglas/10-revisa-las-tareas-programadas.md)
 - [Cuida acentos y codificación](reglas/11-cuida-acentos-y-codificacion.md)
 - [Compara viejo contra nuevo](reglas/12-compara-viejo-contra-nuevo.md)
+- [Ten un plan para regresar](reglas/13-ten-un-plan-para-regresar.md)
