@@ -25,3 +25,4 @@ Abre solo las que apliquen al caso.
 - [Cada agente hace algo distinto](reglas/02-cada-agente-hace-algo-distinto.md)
 - [Reparte solo lo que es independiente](reglas/03-reparte-solo-lo-que-es-independiente.md)
 - [Da un encargo completo](reglas/04-da-un-encargo-completo.md)
+- [Pide un formato de salida](reglas/05-pide-un-formato-de-salida.md)
