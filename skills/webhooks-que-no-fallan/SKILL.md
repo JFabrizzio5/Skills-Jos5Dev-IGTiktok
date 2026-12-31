@@ -37,3 +37,4 @@ Abre solo las que apliquen al caso.
 - [Haz una conciliación](reglas/14-haz-una-conciliacion.md)
 - [Contesta el código correcto](reglas/15-contesta-el-codigo-correcto.md)
 - [Usa HTTPS](reglas/16-usa-https.md)
+- [Un secreto por ambiente](reglas/17-un-secreto-por-ambiente.md)
