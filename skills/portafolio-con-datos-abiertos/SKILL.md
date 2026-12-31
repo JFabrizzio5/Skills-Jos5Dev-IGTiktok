@@ -22,3 +22,4 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 Abre solo las que apliquen al caso.
 
 - [Escoge un problema que tú tengas](reglas/01-escoge-un-problema-que-tu-tengas.md)
+- [Busca la fuente oficial](reglas/02-busca-la-fuente-oficial.md)
