@@ -22,3 +22,4 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 Abre solo las que apliquen al caso.
 
 - [Empieza con un solo agente](reglas/01-empieza-con-un-solo-agente.md)
+- [Cada agente hace algo distinto](reglas/02-cada-agente-hace-algo-distinto.md)
