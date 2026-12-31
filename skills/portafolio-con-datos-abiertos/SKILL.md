@@ -37,3 +37,4 @@ Abre solo las que apliquen al caso.
 - [No dependas solo del color](reglas/14-no-dependas-solo-del-color.md)
 - [Pide la ubicación solo si hace falta](reglas/15-pide-la-ubicacion-solo-si-hace-falta.md)
 - [Manda avisos solo a quien los pidió](reglas/16-manda-avisos-solo-a-quien-los-pidio.md)
+- [Guarda datos de ejemplo](reglas/17-guarda-datos-de-ejemplo.md)
