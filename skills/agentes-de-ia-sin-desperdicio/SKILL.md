@@ -30,3 +30,4 @@ Abre solo las que apliquen al caso.
 - [Pon un presupuesto](reglas/07-pon-un-presupuesto.md)
 - [Comprueba con herramientas, no con confianza](reglas/08-comprueba-con-herramientas-no-con-confianza.md)
 - [Quien revisa no debe saber tu respuesta](reglas/09-quien-revisa-no-debe-saber-tu-respuesta.md)
+- [Un archivo, un dueño](reglas/10-un-archivo-un-dueno.md)
