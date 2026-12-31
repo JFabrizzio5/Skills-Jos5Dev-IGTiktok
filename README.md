@@ -14,3 +14,4 @@ Búscame como **@jos5dev**.
 | [Docker sin sorpresas](skills/docker-sin-sorpresas/SKILL.md) | ¿Qué es Docker? El tóper del kínder |
 | [Caché con cabeza](skills/cache-con-cabeza/SKILL.md) | ¿Qué es la caché? Tacos al pastor |
 | [Webhooks que no fallan](skills/webhooks-que-no-fallan/SKILL.md) | ¿Qué es un webhook? La tortillería |
+| [Primer empleo como programador](skills/primer-empleo-programador/SKILL.md) | Tu primer empleo: no es tu código |

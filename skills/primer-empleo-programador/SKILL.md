@@ -1,0 +1,22 @@
+---
+name: primer-empleo-programador
+description: Prepara entrevistas, prueba técnica y CV para el primer trabajo como programador, sin inventar experiencia. Úsala cuando digan "tengo entrevista", "revisa mi CV de programador", "practica conmigo la prueba técnica" o "me rechazaron".
+---
+
+# Primer empleo como programador
+
+## Pasos
+
+1. Pide la vacante y su experiencia real.
+2. Haz una pregunta a la vez, como en una entrevista.
+3. Escucha cómo razona y pregunta por qué escogió cada cosa.
+4. Señala una fortaleza y un cambio concreto, con ejemplo.
+5. Repite la respuesta mejorada con sus propias palabras.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.
