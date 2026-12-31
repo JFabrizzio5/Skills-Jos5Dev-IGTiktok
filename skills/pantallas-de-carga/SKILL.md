@@ -72,3 +72,4 @@ Abre solo las que apliquen al caso.
 - [Respeta a quien pidió menos movimiento](reglas/14-respeta-a-quien-pidio-menos-movimiento.md)
 - [Prueba con la red lenta](reglas/15-prueba-con-la-red-lenta.md)
 - [Pon límite de tiempo a la petición](reglas/16-pon-limite-de-tiempo-a-la-peticion.md)
+- [Cancela lo que ya no se necesita](reglas/17-cancela-lo-que-ya-no-se-necesita.md)
