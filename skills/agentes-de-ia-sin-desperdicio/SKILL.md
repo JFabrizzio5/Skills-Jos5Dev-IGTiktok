@@ -28,3 +28,4 @@ Abre solo las que apliquen al caso.
 - [Pide un formato de salida](reglas/05-pide-un-formato-de-salida.md)
 - [Define cuándo se termina](reglas/06-define-cuando-se-termina.md)
 - [Pon un presupuesto](reglas/07-pon-un-presupuesto.md)
+- [Comprueba con herramientas, no con confianza](reglas/08-comprueba-con-herramientas-no-con-confianza.md)
