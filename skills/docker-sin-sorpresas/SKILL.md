@@ -1,0 +1,22 @@
+---
+name: docker-sin-sorpresas
+description: Revisa un Dockerfile y un Compose para que el proyecto corra igual en otra máquina y no pierda datos ni enseñe secretos. Úsala cuando digan "en mi máquina sí funciona", "revisa mi Docker", "mi contenedor no conecta con la base" o al preparar un despliegue.
+---
+
+# Docker sin sorpresas
+
+## Pasos
+
+1. Lee el Dockerfile, el Compose y el `.dockerignore`; corre `python scripts/revisa.py <carpeta>`.
+2. Separa lo que rompe o expone datos de lo que solo es mejora.
+3. Propón cambios pequeños y explica cada uno.
+4. Construye y levanta desde cero en una carpeta nueva.
+5. No borres volúmenes ni imágenes sin enseñar antes qué contienen.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.
