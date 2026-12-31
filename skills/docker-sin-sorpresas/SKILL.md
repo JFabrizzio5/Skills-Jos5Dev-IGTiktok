@@ -25,3 +25,4 @@ Abre solo las que apliquen al caso.
 - [Copia primero las dependencias](reglas/02-copia-primero-las-dependencias.md)
 - [Usa un `.dockerignore`](reglas/03-usa-un-dockerignore.md)
 - [Los secretos no van en la imagen](reglas/04-los-secretos-no-van-en-la-imagen.md)
+- [Separa construir de ejecutar](reglas/05-separa-construir-de-ejecutar.md)
