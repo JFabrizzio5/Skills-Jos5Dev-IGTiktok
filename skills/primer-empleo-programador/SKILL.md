@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [No escribas porcentajes de habilidad](reglas/13-no-escribas-porcentajes-de-habilidad.md)
 - [Practica explicar a alguien que no programa](reglas/14-practica-explicar-a-alguien-que-no-programa.md)
 - [Acepta la pista](reglas/15-acepta-la-pista.md)
+- [Prepara preguntas para ellos](reglas/16-prepara-preguntas-para-ellos.md)
