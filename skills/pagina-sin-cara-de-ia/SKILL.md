@@ -39,3 +39,4 @@ Abre solo las que apliquen al caso.
 - [Pon cómo encontrarte](reglas/16-pon-como-encontrarte.md)
 - [Quita las secciones que no dicen nada](reglas/17-quita-las-secciones-que-no-dicen-nada.md)
 - [Revisa los enlaces](reglas/18-revisa-los-enlaces.md)
+- [Cambia el título y la vista previa](reglas/19-cambia-el-titulo-y-la-vista-previa.md)
