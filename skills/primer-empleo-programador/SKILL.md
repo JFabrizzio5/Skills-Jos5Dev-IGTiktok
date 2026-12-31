@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [Revisa tu perfil como si fueras otra persona](reglas/17-revisa-tu-perfil-como-si-fueras-otra.md)
 - [Pide retroalimentación si te rechazan](reglas/18-pide-retroalimentacion-si-te-rechazan.md)
 - [Lleva registro de tus solicitudes](reglas/19-lleva-registro-de-tus-solicitudes.md)
+- [Cuida cómo tratas a la gente](reglas/20-cuida-como-tratas-a-la-gente.md)
