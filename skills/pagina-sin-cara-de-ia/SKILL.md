@@ -38,3 +38,4 @@ Abre solo las que apliquen al caso.
 - [Contesta las dudas de verdad](reglas/15-contesta-las-dudas-de-verdad.md)
 - [Pon cómo encontrarte](reglas/16-pon-como-encontrarte.md)
 - [Quita las secciones que no dicen nada](reglas/17-quita-las-secciones-que-no-dicen-nada.md)
+- [Revisa los enlaces](reglas/18-revisa-los-enlaces.md)
