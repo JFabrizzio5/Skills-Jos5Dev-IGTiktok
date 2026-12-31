@@ -34,3 +34,4 @@ Abre solo las que apliquen al caso.
 - [Evita cadenas largas de llamadas](reglas/11-evita-cadenas-largas-de-llamadas.md)
 - [Dale un identificador a cada petición](reglas/12-dale-un-identificador-a-cada-peticion.md)
 - [Cambia los contratos sin romper](reglas/13-cambia-los-contratos-sin-romper.md)
+- [Automatiza antes de dividir](reglas/14-automatiza-antes-de-dividir.md)
