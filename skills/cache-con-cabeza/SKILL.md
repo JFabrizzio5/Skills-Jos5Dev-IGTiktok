@@ -39,3 +39,4 @@ Abre solo las que apliquen al caso.
 - [Borra después de guardar en la base](reglas/16-borra-despues-de-guardar-en-la-base.md)
 - [Aprovecha la del navegador](reglas/17-aprovecha-la-del-navegador.md)
 - [Lo privado no va en cachés compartidas](reglas/18-lo-privado-no-va-en-caches-compartidas.md)
+- [Protégela con contraseña y red interna](reglas/19-protegela-con-contrasena-y-red-interna.md)
