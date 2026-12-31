@@ -26,3 +26,4 @@ Abre solo las que apliquen al caso.
 - [Que un módulo no toque las tablas de otro](reglas/03-que-un-modulo-no-toque-las-tablas.md)
 - [Separa cuando algo crece distinto](reglas/04-separa-cuando-algo-crece-distinto.md)
 - [Revisa si tu equipo puede operarlo](reglas/05-revisa-si-tu-equipo-puede-operarlo.md)
+- [Una llamada por red puede fallar](reglas/06-una-llamada-por-red-puede-fallar.md)
