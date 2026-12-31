@@ -1,0 +1,22 @@
+---
+name: indices-de-base-de-datos
+description: Encuentra consultas lentas y decide qué índice ayuda, sin llenar la base de índices. Úsala cuando digan "la consulta tarda", "mi sistema va más lento con más datos", "qué índice pongo" o "revisa este SQL".
+---
+
+# Índices de base de datos
+
+## Pasos
+
+1. Pide la consulta, el motor, las tablas y cuántos renglones tienen.
+2. Lee el plan de ejecución antes de opinar.
+3. Busca primero si trae datos de más o se repite.
+4. Propón un índice y explica qué consulta atiende.
+5. Mide antes y después con un volumen parecido al real.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.

@@ -18,3 +18,4 @@ Búscame como **@jos5dev**.
 | [Agentes de IA sin desperdicio](skills/agentes-de-ia-sin-desperdicio/SKILL.md) | 30 agentes de IA no son 30 empleados |
 | [Monolito o microservicios](skills/monolito-o-microservicios/SKILL.md) | Los microservicios te pueden echar a perder el sistema |
 | [Rescate de sistemas viejos](skills/rescate-de-sistemas-viejos/SKILL.md) | Hay gente haciendo dinero con lo que tú no querrías programar |
+| [Índices de base de datos](skills/indices-de-base-de-datos/SKILL.md) | Tu sistema va más lento con más datos |
