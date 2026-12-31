@@ -64,3 +64,4 @@ Abre solo las que apliquen al caso.
 - [El porcentaje no se inventa](reglas/06-el-porcentaje-no-se-inventa.md)
 - [Toda carga termina en datos, vacío o error](reglas/07-toda-carga-termina-en-datos-vacio-o.md)
 - [El error trae botón de reintentar](reglas/08-el-error-trae-boton-de-reintentar.md)
+- [La lista vacía no es un error](reglas/09-la-lista-vacia-no-es-un-error.md)
