@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [Ten un plan para regresar](reglas/13-ten-un-plan-para-regresar.md)
 - [Agrega registros antes de cambiar](reglas/14-agrega-registros-antes-de-cambiar.md)
 - [Cierra primero lo más peligroso](reglas/15-cierra-primero-lo-mas-peligroso.md)
+- [Mide antes de decir que es lento](reglas/16-mide-antes-de-decir-que-es-lento.md)
