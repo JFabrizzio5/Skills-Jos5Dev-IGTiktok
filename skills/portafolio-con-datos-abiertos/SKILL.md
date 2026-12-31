@@ -27,3 +27,4 @@ Abre solo las que apliquen al caso.
 - [Guarda la llave fuera del código](reglas/04-guarda-la-llave-fuera-del-codigo.md)
 - [Respeta el ritmo de actualización](reglas/05-respeta-el-ritmo-de-actualizacion.md)
 - [Aprende el formato](reglas/06-aprende-el-formato.md)
+- [Separa lo fijo de lo que se mueve](reglas/07-separa-lo-fijo-de-lo-que-se.md)
