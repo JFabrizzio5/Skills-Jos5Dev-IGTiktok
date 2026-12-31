@@ -26,3 +26,4 @@ Abre solo las que apliquen al caso.
 - [Decide cuándo se borra desde el inicio](reglas/03-decide-cuando-se-borra-desde-el-inicio.md)
 - [Toda llave tiene caducidad](reglas/04-toda-llave-tiene-caducidad.md)
 - [El saldo se lee de la fuente](reglas/05-el-saldo-se-lee-de-la-fuente.md)
+- [Incluye al usuario en la llave](reglas/06-incluye-al-usuario-en-la-llave.md)
