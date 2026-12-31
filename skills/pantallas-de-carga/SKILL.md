@@ -71,3 +71,4 @@ Abre solo las que apliquen al caso.
 - [Avisa también a lectores de pantalla](reglas/13-avisa-tambien-a-lectores-de-pantalla.md)
 - [Respeta a quien pidió menos movimiento](reglas/14-respeta-a-quien-pidio-menos-movimiento.md)
 - [Prueba con la red lenta](reglas/15-prueba-con-la-red-lenta.md)
+- [Pon límite de tiempo a la petición](reglas/16-pon-limite-de-tiempo-a-la-peticion.md)
