@@ -30,3 +30,4 @@ Abre solo las que apliquen al caso.
 - [Que tu README se entienda en un minuto](reglas/07-que-tu-readme-se-entienda-en-un.md)
 - [Cuenta un error tuyo](reglas/08-cuenta-un-error-tuyo.md)
 - [Usa situación, acción y resultado](reglas/09-usa-situacion-accion-y-resultado.md)
+- [Di «yo» cuando fuiste tú](reglas/10-di-yo-cuando-fuiste-tu.md)
