@@ -30,3 +30,4 @@ Abre solo las que apliquen al caso.
 - [Confirma lo importante con el proveedor](reglas/07-confirma-lo-importante-con-el-proveedor.md)
 - [Compara monto y moneda](reglas/08-compara-monto-y-moneda.md)
 - [Guarda el aviso original](reglas/09-guarda-el-aviso-original.md)
+- [Ten forma de volver a procesar](reglas/10-ten-forma-de-volver-a-procesar.md)
