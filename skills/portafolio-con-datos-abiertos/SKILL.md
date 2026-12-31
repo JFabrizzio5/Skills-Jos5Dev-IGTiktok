@@ -28,3 +28,4 @@ Abre solo las que apliquen al caso.
 - [Respeta el ritmo de actualización](reglas/05-respeta-el-ritmo-de-actualizacion.md)
 - [Aprende el formato](reglas/06-aprende-el-formato.md)
 - [Separa lo fijo de lo que se mueve](reglas/07-separa-lo-fijo-de-lo-que-se.md)
+- [Convierte bien la hora](reglas/08-convierte-bien-la-hora.md)
