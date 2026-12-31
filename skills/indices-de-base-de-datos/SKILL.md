@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [Revisa las llaves foráneas](reglas/13-revisa-las-llaves-foraneas.md)
 - [Prueba con muchos datos](reglas/14-prueba-con-muchos-datos.md)
 - [Créalo sin detener el servicio](reglas/15-crealo-sin-detener-el-servicio.md)
+- [Actualiza las estadísticas](reglas/16-actualiza-las-estadisticas.md)
