@@ -22,3 +22,4 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 Abre solo las que apliquen al caso.
 
 - [Guarda las decisiones del proyecto](reglas/01-guarda-las-decisiones-del-proyecto.md)
+- [Explica un pedazo sin preguntarle a la IA](reglas/02-explica-un-pedazo-sin-preguntarle-a-la.md)
