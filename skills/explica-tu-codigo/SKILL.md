@@ -33,3 +33,4 @@ Abre solo las que apliquen al caso.
 - [Pregunta qué pasa si llega vacío](reglas/10-pregunta-que-pasa-si-llega-vacio.md)
 - [Entiende cada dependencia nueva](reglas/11-entiende-cada-dependencia-nueva.md)
 - [Cambia los nombres que no dicen nada](reglas/12-cambia-los-nombres-que-no-dicen-nada.md)
+- [El comentario cuenta lo que el código no puede](reglas/13-el-comentario-cuenta-lo-que-el-codigo.md)
