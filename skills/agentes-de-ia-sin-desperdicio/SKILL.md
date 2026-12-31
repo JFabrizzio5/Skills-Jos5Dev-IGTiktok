@@ -39,3 +39,4 @@ Abre solo las que apliquen al caso.
 - [Escoge el modelo según la tarea](reglas/16-escoge-el-modelo-segun-la-tarea.md)
 - [Dale solo el contexto que ocupa](reglas/17-dale-solo-el-contexto-que-ocupa.md)
 - [Guarda lo que decidió](reglas/18-guarda-lo-que-decidio.md)
+- [Junta ejemplos que sirvan de prueba](reglas/19-junta-ejemplos-que-sirvan-de-prueba.md)
