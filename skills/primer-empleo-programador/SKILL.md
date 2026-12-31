@@ -32,3 +32,4 @@ Abre solo las que apliquen al caso.
 - [Usa situación, acción y resultado](reglas/09-usa-situacion-accion-y-resultado.md)
 - [Di «yo» cuando fuiste tú](reglas/10-di-yo-cuando-fuiste-tu.md)
 - [Adapta el CV a la vacante](reglas/11-adapta-el-cv-a-la-vacante.md)
+- [Pon resultados que puedas comprobar](reglas/12-pon-resultados-que-puedas-comprobar.md)
