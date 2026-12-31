@@ -38,3 +38,4 @@ Abre solo las que apliquen al caso.
 - [Usa código para lo repetible](reglas/15-usa-codigo-para-lo-repetible.md)
 - [Escoge el modelo según la tarea](reglas/16-escoge-el-modelo-segun-la-tarea.md)
 - [Dale solo el contexto que ocupa](reglas/17-dale-solo-el-contexto-que-ocupa.md)
+- [Guarda lo que decidió](reglas/18-guarda-lo-que-decidio.md)
