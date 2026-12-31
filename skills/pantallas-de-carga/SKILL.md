@@ -73,3 +73,4 @@ Abre solo las que apliquen al caso.
 - [Prueba con la red lenta](reglas/15-prueba-con-la-red-lenta.md)
 - [Pon límite de tiempo a la petición](reglas/16-pon-limite-de-tiempo-a-la-peticion.md)
 - [Cancela lo que ya no se necesita](reglas/17-cancela-lo-que-ya-no-se-necesita.md)
+- [Reserva el espacio de las imágenes](reglas/18-reserva-el-espacio-de-las-imagenes.md)
