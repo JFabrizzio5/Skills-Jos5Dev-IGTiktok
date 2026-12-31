@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [Limita la memoria](reglas/13-limita-la-memoria.md)
 - [Mide si de verdad acierta](reglas/14-mide-si-de-verdad-acierta.md)
 - [Guarda respuestas, no errores](reglas/15-guarda-respuestas-no-errores.md)
+- [Borra después de guardar en la base](reglas/16-borra-despues-de-guardar-en-la-base.md)
