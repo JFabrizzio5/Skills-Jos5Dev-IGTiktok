@@ -31,3 +31,4 @@ Abre solo las que apliquen al caso.
 - [Agrega versión a la llave](reglas/08-agrega-version-a-la-llave.md)
 - [Que no caduquen todas juntas](reglas/09-que-no-caduquen-todas-juntas.md)
 - [Que uno solo la vuelva a llenar](reglas/10-que-uno-solo-la-vuelva-a-llenar.md)
+- [La app debe vivir sin ella](reglas/11-la-app-debe-vivir-sin-ella.md)
