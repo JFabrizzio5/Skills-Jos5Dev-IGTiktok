@@ -38,3 +38,4 @@ Abre solo las que apliquen al caso.
 - [Pide la ubicación solo si hace falta](reglas/15-pide-la-ubicacion-solo-si-hace-falta.md)
 - [Manda avisos solo a quien los pidió](reglas/16-manda-avisos-solo-a-quien-los-pidio.md)
 - [Guarda datos de ejemplo](reglas/17-guarda-datos-de-ejemplo.md)
+- [Prueba con respuestas raras](reglas/18-prueba-con-respuestas-raras.md)
