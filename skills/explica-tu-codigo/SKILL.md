@@ -34,3 +34,4 @@ Abre solo las que apliquen al caso.
 - [Entiende cada dependencia nueva](reglas/11-entiende-cada-dependencia-nueva.md)
 - [Cambia los nombres que no dicen nada](reglas/12-cambia-los-nombres-que-no-dicen-nada.md)
 - [El comentario cuenta lo que el código no puede](reglas/13-el-comentario-cuenta-lo-que-el-codigo.md)
+- [Ten a la mano cómo regresar](reglas/14-ten-a-la-mano-como-regresar.md)
