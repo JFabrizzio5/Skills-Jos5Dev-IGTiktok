@@ -37,3 +37,4 @@ Abre solo las que apliquen al caso.
 - [Practica explicar a alguien que no programa](reglas/14-practica-explicar-a-alguien-que-no-programa.md)
 - [Acepta la pista](reglas/15-acepta-la-pista.md)
 - [Prepara preguntas para ellos](reglas/16-prepara-preguntas-para-ellos.md)
+- [Revisa tu perfil como si fueras otra persona](reglas/17-revisa-tu-perfil-como-si-fueras-otra.md)
