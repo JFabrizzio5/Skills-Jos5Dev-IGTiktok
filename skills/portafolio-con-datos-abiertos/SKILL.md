@@ -34,3 +34,4 @@ Abre solo las que apliquen al caso.
 - [Di que es una estimación](reglas/11-di-que-es-una-estimacion.md)
 - [Empieza con una sola ruta](reglas/12-empieza-con-una-sola-ruta.md)
 - [Hazlo para el celular](reglas/13-hazlo-para-el-celular.md)
+- [No dependas solo del color](reglas/14-no-dependas-solo-del-color.md)
