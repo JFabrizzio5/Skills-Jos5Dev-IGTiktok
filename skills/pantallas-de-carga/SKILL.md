@@ -60,3 +60,4 @@ Abre solo las que apliquen al caso.
 - [Skeleton cuando ya sabes la forma](reglas/02-skeleton-cuando-ya-sabes-la-forma.md)
 - [Spinner solo dentro de lo que espera](reglas/03-spinner-solo-dentro-de-lo-que-espera.md)
 - [Barra de progreso arriba de diez segundos](reglas/04-barra-de-progreso-arriba-de-diez-segundos.md)
+- [El skeleton mide lo mismo que el contenido](reglas/05-el-skeleton-mide-lo-mismo-que-el.md)
