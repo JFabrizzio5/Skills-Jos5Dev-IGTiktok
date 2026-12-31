@@ -39,3 +39,4 @@ Abre solo las que apliquen al caso.
 - [Actualiza las estadísticas](reglas/16-actualiza-las-estadisticas.md)
 - [Encuentra las consultas repetidas](reglas/17-encuentra-las-consultas-repetidas.md)
 - [Activa el registro de lentas](reglas/18-activa-el-registro-de-lentas.md)
+- [Mide antes y después](reglas/19-mide-antes-y-despues.md)
