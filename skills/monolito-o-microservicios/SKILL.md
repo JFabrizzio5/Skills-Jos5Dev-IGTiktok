@@ -30,3 +30,4 @@ Abre solo las que apliquen al caso.
 - [Cada servicio es dueño de sus datos](reglas/07-cada-servicio-es-dueno-de-sus-datos.md)
 - [Ya no hay una sola transacción](reglas/08-ya-no-hay-una-sola-transaccion.md)
 - [Guarda el evento junto con el cambio](reglas/09-guarda-el-evento-junto-con-el-cambio.md)
+- [Cuidado con el monolito repartido](reglas/10-cuidado-con-el-monolito-repartido.md)
