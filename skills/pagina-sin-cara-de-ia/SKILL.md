@@ -27,3 +27,4 @@ Abre solo las que apliquen al caso.
 - [Cambia el texto de comercial por algo real](reglas/04-cambia-el-texto-de-comercial-por-algo.md)
 - [Revísala primero en el celular](reglas/05-revisala-primero-en-el-celular.md)
 - [Dale una referencia que te guste](reglas/06-dale-una-referencia-que-te-guste.md)
+- [Usa fotos tuyas](reglas/07-usa-fotos-tuyas.md)
