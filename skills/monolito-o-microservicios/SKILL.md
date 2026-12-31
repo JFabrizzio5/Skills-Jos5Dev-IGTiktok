@@ -22,3 +22,4 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 Abre solo las que apliquen al caso.
 
 - [Empieza con un monolito modular](reglas/01-empieza-con-un-monolito-modular.md)
+- [Separa por área del negocio](reglas/02-separa-por-area-del-negocio.md)
