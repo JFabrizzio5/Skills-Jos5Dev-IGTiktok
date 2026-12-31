@@ -29,3 +29,4 @@ Abre solo las que apliquen al caso.
 - [Una llamada por red puede fallar](reglas/06-una-llamada-por-red-puede-fallar.md)
 - [Cada servicio es dueño de sus datos](reglas/07-cada-servicio-es-dueno-de-sus-datos.md)
 - [Ya no hay una sola transacción](reglas/08-ya-no-hay-una-sola-transaccion.md)
+- [Guarda el evento junto con el cambio](reglas/09-guarda-el-evento-junto-con-el-cambio.md)
