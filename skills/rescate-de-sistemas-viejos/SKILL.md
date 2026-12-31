@@ -24,3 +24,4 @@ Abre solo las que apliquen al caso.
 - [Haz un respaldo y prueba restaurarlo](reglas/01-haz-un-respaldo-y-prueba-restaurarlo.md)
 - [Averigua quién lo usa](reglas/02-averigua-quien-lo-usa.md)
 - [Copia lo que corre de verdad](reglas/03-copia-lo-que-corre-de-verdad.md)
+- [Escribe pruebas de lo que hace hoy](reglas/04-escribe-pruebas-de-lo-que-hace-hoy.md)
