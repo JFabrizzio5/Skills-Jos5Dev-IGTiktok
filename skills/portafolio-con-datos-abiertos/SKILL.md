@@ -1,0 +1,22 @@
+---
+name: portafolio-con-datos-abiertos
+description: Convierte una fuente de datos abiertos, como transporte en tiempo real, en un proyecto de portafolio que se pueda enseñar y defender. Úsala cuando digan "idea para mi portafolio", "quiero usar la API del Metrobús", "GTFS" o "un proyecto real para conseguir trabajo".
+---
+
+# Portafolio con datos abiertos
+
+## Pasos
+
+1. Escoge una pregunta que el proyecto va a contestar.
+2. Verifica la fuente oficial, su formato y sus condiciones.
+3. Haz la versión más chica: una ruta y una pantalla.
+4. Agrega errores, datos viejos y modo de demostración.
+5. Publícalo y escribe qué decidiste y por qué.
+
+## Cómo responder
+
+Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por qué importa y qué cambiarías. Separa lo comprobado de lo que supones, y no cambies archivos sin que te lo pidan.
+
+## Reglas a detalle
+
+Abre solo las que apliquen al caso.

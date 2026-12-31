@@ -19,3 +19,4 @@ Búscame como **@jos5dev**.
 | [Monolito o microservicios](skills/monolito-o-microservicios/SKILL.md) | Los microservicios te pueden echar a perder el sistema |
 | [Rescate de sistemas viejos](skills/rescate-de-sistemas-viejos/SKILL.md) | Hay gente haciendo dinero con lo que tú no querrías programar |
 | [Índices de base de datos](skills/indices-de-base-de-datos/SKILL.md) | Tu sistema va más lento con más datos |
+| [Portafolio con datos abiertos](skills/portafolio-con-datos-abiertos/SKILL.md) | ¿Cómo sabe la pantalla cuándo llega el Metrobús? |
