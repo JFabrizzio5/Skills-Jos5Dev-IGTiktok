@@ -66,3 +66,4 @@ Abre solo las que apliquen al caso.
 - [El error trae botón de reintentar](reglas/08-el-error-trae-boton-de-reintentar.md)
 - [La lista vacía no es un error](reglas/09-la-lista-vacia-no-es-un-error.md)
 - [Bloquea el botón mientras guarda](reglas/10-bloquea-el-boton-mientras-guarda.md)
+- [Conserva lo que ya se veía](reglas/11-conserva-lo-que-ya-se-veia.md)
