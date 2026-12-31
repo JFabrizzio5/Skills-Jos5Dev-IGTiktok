@@ -29,3 +29,4 @@ Abre solo las que apliquen al caso.
 - [No confíes en el orden](reglas/06-no-confies-en-el-orden.md)
 - [Confirma lo importante con el proveedor](reglas/07-confirma-lo-importante-con-el-proveedor.md)
 - [Compara monto y moneda](reglas/08-compara-monto-y-moneda.md)
+- [Guarda el aviso original](reglas/09-guarda-el-aviso-original.md)
