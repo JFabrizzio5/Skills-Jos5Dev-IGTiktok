@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [Mira los registros antes de reiniciar](reglas/17-mira-los-registros-antes-de-reiniciar.md)
 - [Cuidado al limpiar](reglas/18-cuidado-al-limpiar.md)
 - [Construye para el procesador correcto](reglas/19-construye-para-el-procesador-correcto.md)
+- [Pruébalo desde cero](reglas/20-pruebalo-desde-cero.md)
