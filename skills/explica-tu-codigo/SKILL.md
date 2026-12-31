@@ -24,3 +24,4 @@ Abre solo las que apliquen al caso.
 - [Guarda las decisiones del proyecto](reglas/01-guarda-las-decisiones-del-proyecto.md)
 - [Explica un pedazo sin preguntarle a la IA](reglas/02-explica-un-pedazo-sin-preguntarle-a-la.md)
 - [Di el porqué, no solo el qué](reglas/03-di-el-porque-no-solo-el-que.md)
+- [Lee el cambio antes de aceptarlo](reglas/04-lee-el-cambio-antes-de-aceptarlo.md)
