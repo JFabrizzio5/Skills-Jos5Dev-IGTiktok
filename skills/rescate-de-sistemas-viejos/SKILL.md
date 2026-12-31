@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [No cambies datos sin una copia](reglas/17-no-cambies-datos-sin-una-copia.md)
 - [Habla con quien lo opera](reglas/18-habla-con-quien-lo-opera.md)
 - [Documenta lo que descubras](reglas/19-documenta-lo-que-descubras.md)
+- [Explica el riesgo en términos del negocio](reglas/20-explica-el-riesgo-en-terminos-del-negocio.md)
