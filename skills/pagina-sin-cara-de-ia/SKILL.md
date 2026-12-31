@@ -26,3 +26,4 @@ Abre solo las que apliquen al caso.
 - [Las tarjetas con emoji no explican](reglas/03-las-tarjetas-con-emoji-no-explican.md)
 - [Cambia el texto de comercial por algo real](reglas/04-cambia-el-texto-de-comercial-por-algo.md)
 - [Revísala primero en el celular](reglas/05-revisala-primero-en-el-celular.md)
+- [Dale una referencia que te guste](reglas/06-dale-una-referencia-que-te-guste.md)
