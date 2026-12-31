@@ -31,3 +31,4 @@ Abre solo las que apliquen al caso.
 - [Convierte bien la hora](reglas/08-convierte-bien-la-hora.md)
 - [Enseña de cuándo es el dato](reglas/09-ensena-de-cuando-es-el-dato.md)
 - [Contempla que la fuente se caiga](reglas/10-contempla-que-la-fuente-se-caiga.md)
+- [Di que es una estimación](reglas/11-di-que-es-una-estimacion.md)
