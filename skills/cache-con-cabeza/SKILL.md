@@ -38,3 +38,4 @@ Abre solo las que apliquen al caso.
 - [Guarda respuestas, no errores](reglas/15-guarda-respuestas-no-errores.md)
 - [Borra después de guardar en la base](reglas/16-borra-despues-de-guardar-en-la-base.md)
 - [Aprovecha la del navegador](reglas/17-aprovecha-la-del-navegador.md)
+- [Lo privado no va en cachés compartidas](reglas/18-lo-privado-no-va-en-caches-compartidas.md)
