@@ -27,3 +27,4 @@ Abre solo las que apliquen al caso.
 - [Lee el cambio antes de aceptarlo](reglas/04-lee-el-cambio-antes-de-aceptarlo.md)
 - [Pide cambios pequeños](reglas/05-pide-cambios-pequenos.md)
 - [Sigue un dato de principio a fin](reglas/06-sigue-un-dato-de-principio-a-fin.md)
+- [Rompe algo a propósito](reglas/07-rompe-algo-a-proposito.md)
