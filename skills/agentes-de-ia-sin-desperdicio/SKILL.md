@@ -40,3 +40,4 @@ Abre solo las que apliquen al caso.
 - [Dale solo el contexto que ocupa](reglas/17-dale-solo-el-contexto-que-ocupa.md)
 - [Guarda lo que decidió](reglas/18-guarda-lo-que-decidio.md)
 - [Junta ejemplos que sirvan de prueba](reglas/19-junta-ejemplos-que-sirvan-de-prueba.md)
+- [Mide contra hacerlo sin agente](reglas/20-mide-contra-hacerlo-sin-agente.md)
