@@ -27,3 +27,4 @@ Abre solo las que apliquen al caso.
 - [Compara la firma en tiempo constante](reglas/04-compara-la-firma-en-tiempo-constante.md)
 - [El mismo aviso puede llegar dos veces](reglas/05-el-mismo-aviso-puede-llegar-dos-veces.md)
 - [No confíes en el orden](reglas/06-no-confies-en-el-orden.md)
+- [Confirma lo importante con el proveedor](reglas/07-confirma-lo-importante-con-el-proveedor.md)
