@@ -26,3 +26,4 @@ Abre solo las que apliquen al caso.
 - [No inventes experiencia](reglas/03-no-inventes-experiencia.md)
 - [Pregunta antes de empezar la prueba](reglas/04-pregunta-antes-de-empezar-la-prueba.md)
 - [Empieza con algo simple que funcione](reglas/05-empieza-con-algo-simple-que-funcione.md)
+- [Ten un proyecto que puedas defender](reglas/06-ten-un-proyecto-que-puedas-defender.md)
