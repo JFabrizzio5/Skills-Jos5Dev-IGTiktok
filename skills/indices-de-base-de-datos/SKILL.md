@@ -33,3 +33,4 @@ Abre solo las que apliquen al caso.
 - [Pocos valores distintos ayudan poco](reglas/10-pocos-valores-distintos-ayudan-poco.md)
 - [Evita saltarte miles de renglones](reglas/11-evita-saltarte-miles-de-renglones.md)
 - [Lo único se protege en la base](reglas/12-lo-unico-se-protege-en-la-base.md)
+- [Revisa las llaves foráneas](reglas/13-revisa-las-llaves-foraneas.md)
