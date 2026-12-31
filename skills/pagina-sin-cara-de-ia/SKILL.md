@@ -28,3 +28,4 @@ Abre solo las que apliquen al caso.
 - [Revísala primero en el celular](reglas/05-revisala-primero-en-el-celular.md)
 - [Dale una referencia que te guste](reglas/06-dale-una-referencia-que-te-guste.md)
 - [Usa fotos tuyas](reglas/07-usa-fotos-tuyas.md)
+- [Un solo botón principal](reglas/08-un-solo-boton-principal.md)
