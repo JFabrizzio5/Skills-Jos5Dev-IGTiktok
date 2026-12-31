@@ -24,3 +24,4 @@ Abre solo las que apliquen al caso.
 - [Guarda lo que se pide a cada rato](reglas/01-guarda-lo-que-se-pide-a-cada.md)
 - [Primero arregla la consulta](reglas/02-primero-arregla-la-consulta.md)
 - [Decide cuándo se borra desde el inicio](reglas/03-decide-cuando-se-borra-desde-el-inicio.md)
+- [Toda llave tiene caducidad](reglas/04-toda-llave-tiene-caducidad.md)
