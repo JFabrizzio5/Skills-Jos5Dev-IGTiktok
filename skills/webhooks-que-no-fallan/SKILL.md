@@ -20,3 +20,5 @@ Empieza por lo que más afecta. Para cada punto di qué encontraste, dónde, por
 ## Reglas a detalle
 
 Abre solo las que apliquen al caso.
+
+- [Responde rápido y trabaja después](reglas/01-responde-rapido-y-trabaja-despues.md)
