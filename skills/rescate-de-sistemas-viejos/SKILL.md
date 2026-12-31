@@ -35,3 +35,4 @@ Abre solo las que apliquen al caso.
 - [Compara viejo contra nuevo](reglas/12-compara-viejo-contra-nuevo.md)
 - [Ten un plan para regresar](reglas/13-ten-un-plan-para-regresar.md)
 - [Agrega registros antes de cambiar](reglas/14-agrega-registros-antes-de-cambiar.md)
+- [Cierra primero lo más peligroso](reglas/15-cierra-primero-lo-mas-peligroso.md)
