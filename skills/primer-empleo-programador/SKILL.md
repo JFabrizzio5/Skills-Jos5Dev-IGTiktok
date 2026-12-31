@@ -27,3 +27,4 @@ Abre solo las que apliquen al caso.
 - [Pregunta antes de empezar la prueba](reglas/04-pregunta-antes-de-empezar-la-prueba.md)
 - [Empieza con algo simple que funcione](reglas/05-empieza-con-algo-simple-que-funcione.md)
 - [Ten un proyecto que puedas defender](reglas/06-ten-un-proyecto-que-puedas-defender.md)
+- [Que tu README se entienda en un minuto](reglas/07-que-tu-readme-se-entienda-en-un.md)
