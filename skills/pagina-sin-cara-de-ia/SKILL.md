@@ -25,3 +25,4 @@ Abre solo las que apliquen al caso.
 - [Sin degradados porque sí](reglas/02-sin-degradados-porque-si.md)
 - [Las tarjetas con emoji no explican](reglas/03-las-tarjetas-con-emoji-no-explican.md)
 - [Cambia el texto de comercial por algo real](reglas/04-cambia-el-texto-de-comercial-por-algo.md)
+- [Revísala primero en el celular](reglas/05-revisala-primero-en-el-celular.md)
