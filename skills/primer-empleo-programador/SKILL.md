@@ -28,3 +28,4 @@ Abre solo las que apliquen al caso.
 - [Empieza con algo simple que funcione](reglas/05-empieza-con-algo-simple-que-funcione.md)
 - [Ten un proyecto que puedas defender](reglas/06-ten-un-proyecto-que-puedas-defender.md)
 - [Que tu README se entienda en un minuto](reglas/07-que-tu-readme-se-entienda-en-un.md)
+- [Cuenta un error tuyo](reglas/08-cuenta-un-error-tuyo.md)
