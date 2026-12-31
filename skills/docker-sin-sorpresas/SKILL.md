@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [Espera a que la base esté lista](reglas/13-espera-a-que-la-base-este-lista.md)
 - [Decide qué pasa si se cae](reglas/14-decide-que-pasa-si-se-cae.md)
 - [Limita la memoria](reglas/15-limita-la-memoria.md)
+- [Controla el tamaño de los registros](reglas/16-controla-el-tamano-de-los-registros.md)
