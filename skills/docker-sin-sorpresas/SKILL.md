@@ -33,3 +33,4 @@ Abre solo las que apliquen al caso.
 - [Escucha en todas las interfaces](reglas/10-escucha-en-todas-las-interfaces.md)
 - [No publiques puertos de más](reglas/11-no-publiques-puertos-de-mas.md)
 - [Agrega una revisión de salud](reglas/12-agrega-una-revision-de-salud.md)
+- [Espera a que la base esté lista](reglas/13-espera-a-que-la-base-este-lista.md)
