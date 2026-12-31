@@ -33,3 +33,4 @@ Abre solo las que apliquen al caso.
 - [No inventes testimonios](reglas/10-no-inventes-testimonios.md)
 - [No inventes números](reglas/11-no-inventes-numeros.md)
 - [Una o dos tipografías](reglas/12-una-o-dos-tipografias.md)
+- [Que el texto se pueda leer](reglas/13-que-el-texto-se-pueda-leer.md)
