@@ -36,3 +36,4 @@ Abre solo las que apliquen al caso.
 - [Revisa si dejaron de llegar](reglas/13-revisa-si-dejaron-de-llegar.md)
 - [Haz una conciliación](reglas/14-haz-una-conciliacion.md)
 - [Contesta el código correcto](reglas/15-contesta-el-codigo-correcto.md)
+- [Usa HTTPS](reglas/16-usa-https.md)
