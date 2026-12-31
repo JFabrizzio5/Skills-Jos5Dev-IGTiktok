@@ -55,3 +55,5 @@ sin índice, traer mil registros para enseñar diez o pedir lo mismo en cada pan
 ## Reglas a detalle
 
 Abre solo las que apliquen al caso.
+
+- [Lo que tarda menos de un segundo no lleva aviso](reglas/01-lo-que-tarda-menos-de-un-segundo.md)
